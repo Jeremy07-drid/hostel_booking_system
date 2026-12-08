@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <title>Student Hostel Booking</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h2>Student Hostel Booking Form</h2>
+            <form action=" process_booking.php" method="POST" id="bookingForm" novalidate>
+                <label for="admission">Admission Number:</label>
+                <input type="text" id="admission" name="admission" required>
+
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="gender">Gender:</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select Gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                </select>
+
+                <label for="hostel">Select Hostel:</label>
+                <select id="hostel" name="hostel" required>
+                    <option value="">Choose Hostel:</option>
+                    <option value="Hostel A">Hostel A</option>
+                    <option value="Hostel B">Hostel B</option>
+                    <option value="Hostel C">Hostel C</option>
+                </select>
+
+                <label for="room">Room Type:</label>
+                <select id="room" name="room" required>
+                    <option value="">Select Room Type</option>
+                    <option value="Single">Single</option>
+                    <option value="Double">Double</option>
+                    <option value="Shared">Shared</option>
+                </select>
+
+                <p id="errorMessage"></p>
+
+                <button type="submit">Book</button>
+                <button type="reset">Cancel</button>
+            </form>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
